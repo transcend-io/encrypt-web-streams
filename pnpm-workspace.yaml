@@ -3,3 +3,6 @@ minimumReleaseAge: 4320 # 3 days
 allowBuilds:
   esbuild: true
   wasm-pack: true
+minimumReleaseAgeExclude:
+  # Renovate security update: pnpm@12.10.0
+  - pnpm@12.10.0
